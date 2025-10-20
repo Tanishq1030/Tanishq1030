@@ -1,14 +1,14 @@
 <h1 align="center">Python Developer | AI/ML Practitioner</h1>
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/your-github-id" alt="Profile" width="120" style="border-radius: 50%;" />
+  <img src="https://avatars.githubusercontent.com/u/178315029?s=400&u=361b0e6e94351fddc4edc3f23dd768c2da6efae3&v=4" alt="Profile" width="120" style="border-radius: 50%;" />
 </p>
 
 ---
 
 ### 👋 Hey there
 
-I'm **Tanishq**, a Python-focused developer exploring the intersection of **Machine Learning**, **Backend Systems**, and **Scalable Architecture**.  
+I’m **Tanishq**, a Python-focused developer exploring the intersection of **Machine Learning**, **Backend Systems**, and **Scalable Architecture**.  
 Currently building projects that merge **FastAPI**, **LangChain**, **Weaviate**, and **Cloud-native AI pipelines**.
 
 ---
@@ -57,10 +57,10 @@ Currently building projects that merge **FastAPI**, **LangChain**, **Weaviate**,
 ### 🔗 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tanishq-dasari-15697231a/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Tanishq1030"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/tanishq-dasari-15697231a/">
+    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Tanishq1030">
+    <img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white"/>
+  </a>
 </p>
-
----
-
-
