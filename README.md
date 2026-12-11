@@ -1,19 +1,16 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Tanishq Dasari — Founder, AnimusLab" width="100%">
 
-  <br>
-
-  <img src="assets/avatar.webp" alt="Black and white close-up portrait of Tanishq Dasari" width="190" />
-
-  <h1>Tanishq Dasari</h1>
-  <p><b>Founder @ AnimusLab</b> · Open-source infrastructure · AI governance</p>
-  <p><i>Building systems that make automated actions accountable.</i></p>
+  <h1><a href="https://animuslab.dev">ANIMUSLAB</a></h1>
+  <p><strong>Independent research &amp; engineering</strong></p>
+  <p>Founded by <strong>Tanishq Dasari</strong> · Open-source infrastructure · AI governance</p>
+  <p><em>Building systems that make automated actions accountable.</em></p>
 
   <a href="https://animuslab.dev"><img src="assets/link-website.svg" alt="Website: animuslab.dev"></a>
   <a href="https://github.com/Tanishq1030"><img src="assets/link-github.svg" alt="GitHub: Tanishq1030"></a>
   <a href="https://www.linkedin.com/in/tanishq-dasari-15697231a/"><img src="assets/link-linkedin.svg" alt="LinkedIn: Connect"></a>
   <a href="mailto:tan@animuslab.dev"><img src="assets/link-email.svg" alt="Email: Get in touch"></a>
   <a href="https://pypi.org/project/anchor-audit/"><img src="assets/link-anchor.svg" alt="Anchor on PyPI, version 6.1.3"></a>
+
 </div>
 
 ---
@@ -77,19 +74,11 @@ Contributor to [FINOS Labs](https://www.finos.org/). A contribution to the DTCC 
 ## GitHub activity
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tanishq1030/Tanishq1030/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tanishq1030/Tanishq1030/output/github-contribution-grid-snake.svg">
-    <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/Tanishq1030/Tanishq1030/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
+  <img
+    src="https://raw.githubusercontent.com/Tanishq1030/Tanishq1030/output/github-contribution-grid-snake.gif"
+    alt="Animated snake moving across my GitHub contribution graph"
+    width="100%">
 </div>
-
-<details>
-  <summary>Contribution animation setup</summary>
-
-  This profile uses the GitHub Actions workflow in `.github/workflows/snake.yml`. It generates light and dark contribution-snake SVGs and publishes them to the `output` branch on a schedule, pushes to `main`, or manual dispatch.
-
-</details>
 
 ## Contact
 
