@@ -1,8 +1,7 @@
 <div align="center">
-
-  <h1><a href="https://animuslab.dev">ANIMUSLAB</a></h1>
-  <p><strong>Independent research &amp; engineering</strong></p>
-  <p>Founded by <strong>Tanishq Dasari</strong> · Open-source infrastructure · AI governance</p>
+  <img src="assets/header.svg" alt="AnimusLab — independent research and engineering" width="100%">
+  <br><br>
+  <p><strong>Founded by Tanishq Dasari</strong> · Independent builder · AI governance</p>
   <p><em>Building systems that make automated actions accountable.</em></p>
 
   <a href="https://animuslab.dev"><img src="assets/link-website.svg" alt="Website: animuslab.dev"></a>
@@ -10,26 +9,25 @@
   <a href="https://www.linkedin.com/in/tanishq-dasari-15697231a/"><img src="assets/link-linkedin.svg" alt="LinkedIn: Connect"></a>
   <a href="mailto:tan@animuslab.dev"><img src="assets/link-email.svg" alt="Email: Get in touch"></a>
   <a href="https://pypi.org/project/anchor-audit/"><img src="assets/link-anchor.svg" alt="Anchor on PyPI, version 6.1.3"></a>
-
 </div>
 
 ---
 
-## About
+## Research direction
 
-I build open-source infrastructure for governing AI agents and automated decision systems, with an initial focus on regulated and financial environments.
+AnimusLab develops open-source infrastructure for governing AI agents and automated decision systems, with an initial focus on regulated and financial environments.
 
-The question behind this work is simple:
+The central question is:
 
 > **Was this action authorized — and can we prove what happened?**
 
-My work focuses on three layers:
+Our work explores three layers of the action lifecycle:
 
 - **Before execution** — inspect code and configuration for policy violations.
 - **At runtime** — enforce controls at the points where actions are taken.
 - **After execution** — preserve a tamper-evident record of decisions and events.
 
-I founded **[AnimusLab](https://animuslab.dev)** as an independent, bootstrapped research and engineering effort. I value technical substance, transparent limitations, and infrastructure that can be independently examined.
+AnimusLab is an independent, bootstrapped research and engineering effort. The goal is to build technically useful infrastructure, document its limitations, and make its behavior open to independent examination.
 
 ## Selected work
 
@@ -52,9 +50,9 @@ pip install anchor-audit
 
 [Source code](https://github.com/AnimusLab/Anchor) · [PyPI](https://pypi.org/project/anchor-audit/) · [Implementation status](https://github.com/AnimusLab/Anchor/blob/main/docs/IMPLEMENTATION_STATUS.md)
 
-I aim to document both what a project enforces and what it does not. Anchor's implementation status distinguishes declared rules from rules that currently have working detectors. Its output is not a compliance certification.
+Anchor's implementation status distinguishes declared rules from rules that currently have working detectors. Its output is not a compliance certification.
 
-## Research
+## Research & publications
 
 - **The $3 Billion Warning: Governance Failures in Automated Finance and the Deterministic Infrastructure Response** — SSRN, 2026. [Read the paper](https://papers.ssrn.com/abstract=6933558)
 - **Anchor: A Federated Governance Engine for Secure and Compliant Agentic AI Systems** — preprint describing Anchor v4.3.5. [DOI record](https://doi.org/10.5281/zenodo.19734724)
@@ -70,24 +68,6 @@ Contributor to [FINOS Labs](https://www.finos.org/). A contribution to the DTCC 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,rust,ts,js,nextjs,fastapi,postgres,docker,git,github,linux&theme=dark" alt="Python, Rust, TypeScript, JavaScript, Next.js, FastAPI, PostgreSQL, Docker, Git, GitHub and Linux">
 </p>
-
-## GitHub activity
-
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/Tanishq1030/Tanishq1030/output/github-contribution-grid-snake.gif"
-    alt="Animated snake moving across my GitHub contribution graph"
-    width="100%">
-</div>
-
-## Contact
-
-For discussions about AI agents, automated decisions, and governance infrastructure:
-
-- Website: [animuslab.dev](https://animuslab.dev)
-- Email: [tan@animuslab.dev](mailto:tan@animuslab.dev)
-- LinkedIn: [Tanishq Dasari](https://www.linkedin.com/in/tanishq-dasari-15697231a/)
-- GitHub: [@Tanishq1030](https://github.com/Tanishq1030)
 
 <div align="center">
   <sub>Build carefully. Document honestly. Improve in public.</sub>
