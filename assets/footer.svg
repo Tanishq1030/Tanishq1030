@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Was this action authorized, and can we prove it?">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1020"/><stop offset="1" stop-color="#0b3b4a"/></linearGradient>
+    <style>.tag { font: 15px "SFMono-Regular", Consolas, "DejaVu Sans Mono", "Courier New", monospace; fill: #94a3b8; letter-spacing: 1px; }</style>
+  </defs>
+  <rect width="1000" height="150" fill="url(#fbg)"/>
+  <path d="M-500 80 C-375 68 -125 92 0 80 C125 68 375 92 500 80 C625 68 875 92 1000 80 C1125 68 1375 92 1500 80 C1625 68 1875 92 2000 80 C2125 68 2375 92 2500 80 C2625 68 2875 92 3000 80 L3000 150 L-500 150 Z" fill="#22d3ee" fill-opacity="0.14"><animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="11s" repeatCount="indefinite"/></path>
+  <path d="M-250 98 C-125 89 125 107 250 98 C375 89 625 107 750 98 C875 89 1125 107 1250 98 C1375 89 1625 107 1750 98 C1875 89 2125 107 2250 98 C2375 89 2625 107 2750 98 C2875 89 3125 107 3250 98 L3250 150 L-250 150 Z" fill="#6366f1" fill-opacity="0.22"><animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="15s" repeatCount="indefinite"/></path>
+  <path d="M-400 114 C-275 107 -25 121 100 114 C225 107 475 121 600 114 C725 107 975 121 1100 114 C1225 107 1475 121 1600 114 C1725 107 1975 121 2100 114 C2225 107 2475 121 2600 114 C2725 107 2975 121 3100 114 L3100 150 L-400 150 Z" fill="#a78bfa" fill-opacity="0.24"><animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="20s" repeatCount="indefinite"/></path>
+  <text x="500" y="52" text-anchor="middle" class="tag">// was this action authorized, and can we prove it?<animate attributeName="opacity" values="0.55;1;0.55" dur="5s" repeatCount="indefinite"/></text>
+</svg>
