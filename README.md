@@ -8,7 +8,7 @@
   <a href="https://github.com/Tanishq1030"><img src="assets/link-github.svg" alt="GitHub: Tanishq1030"></a>
   <a href="https://www.linkedin.com/in/tanishq-dasari-15697231a/"><img src="assets/link-linkedin.svg" alt="LinkedIn: Connect"></a>
   <a href="mailto:tan@animuslab.dev"><img src="assets/link-email.svg" alt="Email: Get in touch"></a>
-  <a href="https://pypi.org/project/anchor-audit/"><img src="assets/link-anchor.svg" alt="Anchor on PyPI, version 6.1.3"></a>
+  <a href="https://pypi.org/project/anchor-audit/"><img src="assets/link-anchor.svg" alt="Anchor on PyPI, version 6.2.2"></a>
 </div>
 
 ---
